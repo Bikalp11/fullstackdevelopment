@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">MyPortfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" id="menu-button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<section id="home" class="home-section">
+    <video autoplay loop muted id="video-background">
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="home-container">
+        <img src="490985811_3739726076171685_2635941303120373796_n.jpg" 
+        class="profile-photo" 
+        alt="My Photo" 
+        style="width: 300px; border-radius:60%;">
+   
+        <div class="home-text">
+            <h2>Introduction </h2>
+            <p>Hello, I'm Bikalp Paudel. A student currently studying Second-year Bachelor in Herald College Kathmandu..</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I passed my secondary higher education from JanaJyoti Vidyamandir , Ghorahi-15,Dang.I am 22 years old and am very attracted towards my learning activities. From the age of 12, I was intrested towards hpw these things in the computer world run. This was the reason i joined my Bachelors in computing at Herald College Kathmamdu.I like travelling to diffrent places as it gives me new perspectives about life.I have set a goal to make my carrer in IT after the completion of my bachelors in Computing and am looking forward to make that thing happen..</p>
+</section>
+
+<section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+    </ul>
+</section>
+
+<section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="project-box">
+        <h3>Portfolio Website</h3>
+        <p>A simple portfolio made using HTML and CSS.</p>
+    </div>
+
+    <h3>Calculator App</h3>
+    <p>Basic calculator created using JavaScript.</p>
+
+    <div class="project-box">
+        <h3>WEATHER APP</h3>
+        <p>Made a weather app using html css anf java in the beggining of my semster .</p>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: paudelbikalp6@gmail.copm</p>
+    <p>Phone: 9810887756</p>
+
+    <!-- Contact form vertical -->
+    <form id="contact-form-id" style="display: flex; flex-direction: column; gap: 12px; width: 300px;">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+    <div id="form-message"></div>
+</section>
+
+<div id="scroll-indicator"></div>
+
+<footer>
+    <p>© 2025 Bikalp Paudel</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
